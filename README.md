@@ -4,7 +4,7 @@
 - 🧑‍💻 Web制作やデザインに挑戦しています！
 - 🌱 学校を卒業後も少しずつ触れて学んでいます！
 - 🎨 Figma・Premiere Pro・After Effects・Notion等を活用しています！
-- 🌟 My page: ＠＠＠
+- 🌟 My page: https://github.com/3inlroo
 - 📫 How to reach me: ＠＠＠
 
 
